@@ -1,1 +1,0 @@
-Planejamento do tempo e escopo
