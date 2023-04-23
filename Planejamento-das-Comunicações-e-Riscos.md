@@ -1,9 +1,11 @@
 ## Plano de Comunicações
-
-![Captura de tela 2023-04-18 115512](https://user-images.githubusercontent.com/61256001/232818141-68d58c60-76ad-4d07-815f-5503a8a289a7.png)
+![Screenshot from 2023-04-23 18-43-06](https://user-images.githubusercontent.com/61256001/233867822-97c4bb98-2ab1-440e-adcf-0fc62a793a3e.png)
 
 
 # Riscos
+
+***
+
 ## EAR
 ![Screenshot from 2023-04-23 18-39-33](https://user-images.githubusercontent.com/61256001/233867646-4e2ecd90-539d-4435-a5f1-85c72d4eb5d7.png)
 
