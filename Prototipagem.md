@@ -87,7 +87,8 @@ Payback: o período de retorno é por volta do mês 11.
 Para que o projeto seja aprovado, esse deverá ser testado tanto pela equipe de desenvolvimento tanto pela equipe de gerência e somente será aprovado se as principais funcionalidades do projeto estiverem funcionando corretamente. Essas funcionalidades são: O usuário deverá ser capaz de se cadastrar e efetuar o login, montar a pizza com os ingredientes desejados (durante a fase de testes serão testados todos os ingredientes), revisar item no carrinho, realizar o pagamento e acompanhar o andamento do pedido (ex: aceitação do pedido, pedido em preparo e pedido saiu para entrega).
 
 ## 10. Critérios de Saída do Projeto
-No caso do projeto Pizza & Beer, o critério de saída do projeto seria o encerramento da equipe de desenvolvimento por meio de trancamento ou desistência da disciplina por parte da maioria dos integrantes do projeto. 
+No caso do projeto Pizza & Beer, o critério de saída do projeto seria o encerramento do projeto em tempo hábil, conforme o cronograma da equipe de desenvolvimento, mesmo que o projeto não seja concluído por completo ou por meio de trancamento ou desistência da disciplina por parte da maioria dos integrantes do projeto. 
+
 
 ## 11. Gerente de projetos
 Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcellos de Souza e Matheus Pereira de Carvalho. Temos a responsabilidade de gerenciar o projeto através de sprints semanais acompanhar o desenvolvimento do projeto e avaliar a qualidade do projeto para garantir um produto funcional e com erros minimizados. Nesse projeto a autoridade fica limitada a acompanhamento e aprovação por meio de testes de qualidade, pois deve-se avaliar se os prazos estão sendo cumpridos e se ao final do projeto os requisitos de aprovação foram alcançados (presente no item 9). Os gerentes de projetos não têm autoridade sobre a equipe de desenvolvimento nesse projeto, há apenas uma orientação baseada nos prazos.
