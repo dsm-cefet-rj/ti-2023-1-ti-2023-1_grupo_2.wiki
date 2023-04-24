@@ -19,6 +19,7 @@ A empresa vem percebendo um grande aumento do número de pedidos, então como a 
 
 ## 3.Requisitos de alto nível
 O sistema deve permitir que os clientes realizem pedidos de pizza por meio de uma interface intuitiva e fácil de usar. 
+
 •O sistema deve permitir que os clientes selecionem o tamanho da pizza, o tipo de massa, o molho e os ingredientes adicionais. 
 •O sistema deve calcular automaticamente o preço do pedido com base nas seleções dos clientes. 
 •O sistema deve permitir que os clientes paguem pelos seus pedidos on-line usando cartões de crédito ou débito. 
