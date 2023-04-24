@@ -14,4 +14,4 @@
 ![Screenshot from 2023-04-23 18-41-01](https://user-images.githubusercontent.com/61256001/233867746-1808b193-c4b2-48a9-8e28-191608313a50.png)
 
 ## Análise Quantitativa de Risco
-![image](https://user-images.githubusercontent.com/61256001/234015830-741e934c-b433-4d93-9afc-7c78e16ef71c.png)
+![image](https://user-images.githubusercontent.com/61256001/234016326-79498f8e-4a2b-4091-ac6c-9b5e33e4e487.png)
