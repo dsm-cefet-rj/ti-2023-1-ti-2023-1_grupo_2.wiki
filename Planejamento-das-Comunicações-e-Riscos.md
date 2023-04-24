@@ -4,8 +4,6 @@
 
 # Riscos
 
-***
-
 ## EAR
 ![Screenshot from 2023-04-23 18-39-33](https://user-images.githubusercontent.com/61256001/233867646-4e2ecd90-539d-4435-a5f1-85c72d4eb5d7.png)
 
