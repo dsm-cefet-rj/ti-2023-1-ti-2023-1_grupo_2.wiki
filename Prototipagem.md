@@ -66,6 +66,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 
 ## 7. Recursos financeiros pré-aprovados
 ### ***Fluxo de Caixa para 24 meses:***
+![image](https://user-images.githubusercontent.com/50560204/234016184-b657dfdb-6dbe-4416-a9e0-e116e6b67dba.png)
 
 Despesas e investimento inicial:
 ## 8. Lista de Partes Interessadas Chave
