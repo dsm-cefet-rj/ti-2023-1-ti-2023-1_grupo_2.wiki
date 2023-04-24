@@ -4,6 +4,6 @@ INCLUIR O CRONOGRAMA COM OS CUSTOS (Matheus)
 
 
 ***
-**# Planejamento de Qualidade**
+#  ***Planejamento de Qualidade***
 
 Incluir diagrama ee detalhamento
