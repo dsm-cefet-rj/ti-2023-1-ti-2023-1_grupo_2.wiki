@@ -81,8 +81,9 @@ R$9.000,00
 
 
 **Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.**
+
 ### ***Fluxo de Caixa para 24 meses:***
-![image](https://user-images.githubusercontent.com/50560204/234016184-b657dfdb-6dbe-4416-a9e0-e116e6b67dba.png)
+![image](https://user-images.githubusercontent.com/50560204/234024830-5d263c76-8f4f-400c-a852-b43f96a16cc6.png)
 
 
 ### ***Projeção com e sem churn-rate:***
