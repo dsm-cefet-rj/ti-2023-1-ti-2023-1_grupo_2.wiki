@@ -74,8 +74,9 @@ R$9.000,00
 ***A taxa SELIC considerada foi de 13,75%.**
 ***
 
-### ***Índice Benefício-Custo:***
+### ***Índice Benefício-Custo e Payback:***
 O Índice Benefício-Custo é de **2,439812625.**
+Payback: o período de retorno é por volta do mês 11.
 
 
 ## 8. Lista de Partes Interessadas Chave
