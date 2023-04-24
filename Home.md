@@ -5,7 +5,7 @@ Projeto Pizza & Beer tem como objetivo desenvolver uma plataforma web para facil
 ## Índice
 [Prototipagem](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/wiki/Prototipagem)
 
-[Planejamento Escopo e Tempo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/wiki/Planejamento-do-Escopo-e-Tempo)
+[Planejamento Escopo, Tempo e Funcionalidades](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/wiki/Planejamento-do-Escopo-e-Tempo)
 
 [Planejamento Custo e Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/wiki/Planejamento-dos-Custos-e-Qualidade)
 
