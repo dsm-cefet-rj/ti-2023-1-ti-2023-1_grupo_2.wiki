@@ -11,13 +11,11 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
  
 -Implementação do sistema dentro do prazo estipulado.
 
--Implementação do sistema rodando bem em todos os dias e horários de funcionamento da pizzaria. 
-
--Adoção da plataforma: o número de pedidos realizados através da plataforma deve ser superior aos pedidos feitos por telefone ou presencialmente.
-
--Redução de erros: a plataforma reduziu significativamente os erros nos pedidos, como confusões de sabores ou ordem de prioridade. 
+-Implementação do sistema rodando bem em todos os dias e horários de funcionamento da pizzaria.  
 
 -Acessibilidade: a plataforma é acessível através de navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente.
+
+- Todos os requisitos de alto nível devem estar presentes e implementados no sistema.
  
  
 
