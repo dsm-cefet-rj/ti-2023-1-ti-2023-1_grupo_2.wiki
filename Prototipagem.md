@@ -63,7 +63,7 @@ Além desses riscos, existem também riscos relacionados a equipe de projetos qu
 ## 7. Recursos financeiros pré-aprovados
 
 ### ***Investimento Inicial:***
-R$9.000,00
+R$7.000,00
 
 ***
 ### ***Fluxo de Caixa para 24 meses:***
