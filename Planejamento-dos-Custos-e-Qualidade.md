@@ -1,6 +1,6 @@
 #  ***Planejamento dos Custos***
 
-INCLUIR O CRONOGRAMA COM OS CUSTOS (Matheus
+INCLUIR O CRONOGRAMA COM OS CUSTOS (Matheus)
 
 
 ***
