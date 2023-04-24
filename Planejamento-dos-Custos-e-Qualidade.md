@@ -12,3 +12,9 @@
 #  ***Planejamento de Qualidade***
 
 ![image](https://user-images.githubusercontent.com/61256001/234101616-acca71cf-61fb-4999-8e50-43e3b3b9d0ef.png)
+
+O controle de qualidade será feito por meio de testes constantes. Cada um dos integrantes da equipe de gestão será responsável pelo teste de determinadas entidades no software.
+
+* Os gestores Rafael e JOão serão responsáveis por testes na entidade Pedido, realiza por Bernardo.
+* O gestor Guilherme será responsável por testes na entidade Item, realizada por Karen
+* O gestor Matheus será responsavél por testes na entidade Carrinhom realizada por Eduardo.
