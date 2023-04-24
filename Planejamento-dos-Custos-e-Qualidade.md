@@ -6,8 +6,8 @@
 
 | Pacotes de trabalho | R$18.558,00 |
 | ------------- | ------------- |
-| Reserva de contigência - 10% | R$1.855,8 |
-| Total do orçameto |R$20.413,8|
+| Reserva de contingência - 10% | R$1.855,8 |
+| Total do orçamento |R$20.413,8|
 ***
 #  ***Planejamento de Qualidade***
 
