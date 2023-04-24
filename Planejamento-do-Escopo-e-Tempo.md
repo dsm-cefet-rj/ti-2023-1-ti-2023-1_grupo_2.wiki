@@ -2,7 +2,7 @@
 
 
 ![image](https://user-images.githubusercontent.com/61256001/234037184-61e4bfb4-12e8-4607-95f6-f56d2e8b4808.png)
-![image](https://user-images.githubusercontent.com/61256001/234037504-d7563de1-b2fc-49ea-80b6-1d0b73349619.png)
+![image](https://user-images.githubusercontent.com/61256001/234070238-aad65efc-d22e-44b0-bd99-c209c0363459.png)
 
 
 # ***Diagrama de Grantt***
