@@ -1,11 +1,11 @@
 ## 1. Propósito do projeto
-A empresa vem percebendo um grande aumento do número de pedidos, então como a demanda tem aumentado o sistema manual de pedidos se torna confuso e ineficiente, pois a empresa teria de ter uma quantidade grande de atendentes e telefones para que todos os clientes pudessem fazer os pedidos. Partindo desse princípio, uma solução é o desenvolvimento de uma plataforma mobile e web para facilitar o recebimento e armazenamento dos pedidos, podendo registrar tudo de maneira mais rápida e eficiente. Com a plataforma online os clientes podem fazer os pedidos sem que tenham que falar com um atendente, isso gera mais rapidez e fluidez no recebimento de pedidos.
+A empresa vem percebendo um grande aumento do número de pedidos, então como a demanda tem aumentado o sistema manual de pedidos se torna confuso e ineficiente, pois a empresa teria de ter uma quantidade grande de atendentes e telefones para que todos os clientes pudessem fazer os pedidos. Partindo desse princípio, uma solução é o desenvolvimento de uma plataforma web para facilitar o recebimento e armazenamento dos pedidos, podendo registrar tudo de maneira mais rápida e eficiente. Com a plataforma online os clientes podem fazer os pedidos sem que tenham que falar com um atendente, isso gera mais rapidez e fluidez no recebimento de pedidos.
 
 ## 2.Objetivos de Projeto Mensuráveis e Critérios de Sucesso Relacionados
  
 ### Objetivos:  
  
-Desenvolvimento de um software que permita aos clientes de uma pizzaria realizarem seus pedidos através de uma plataforma acessível tanto via dispositivos móveis quanto via computador e que gere uma melhor recebimento dos pedidos pela pizzaria. 
+Desenvolvimento de um software que permita aos clientes de uma pizzaria realizarem seus pedidos através de uma plataforma acessível via computador e que gere uma melhor recebimento dos pedidos pela pizzaria. 
  
 ### Critérios de sucesso:  
  
@@ -17,7 +17,7 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
 
 -Redução de erros: a plataforma reduziu significativamente os erros nos pedidos, como confusões de sabores ou ordem de prioridade. 
 
--Acessibilidade: a plataforma é acessível através de dispositivos móveis e navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente.
+-Acessibilidade: a plataforma é acessível através de navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente.
  
  
 
@@ -38,7 +38,7 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
 ## 4.Descrição do Projeto de Alto Nível, Limites e Principais Entregáveis
 
 ### Descrição do Projeto: 
-A Pizza&Beer DuKaharioca é uma plataforma de delivery de pizzas que visa oferecer um serviço de qualidade para os clientes, permitindo que eles encomendem suas pizzas favoritas de forma rápida e fácil através de um aplicativo móvel ou do site. A plataforma possui um catálogo de produtos separados em categorias, como pizzas veganas, vegetarianas e clássicas, além de acompanhamentos e bebidas. Os usuários podem personalizar suas pizzas escolhendo o tamanho e os ingredientes desejados e têm a opção de adicionar outros itens ao seu carrinho de compras. O pagamento pode ser feito através de diversas opções disponíveis na plataforma. Os clientes são notificados quando suas pizzas estão prontas e em trânsito. 
+A Pizza&Beer DuKaharioca é uma plataforma de delivery de pizzas que visa oferecer um serviço de qualidade para os clientes, permitindo que eles encomendem suas pizzas favoritas de forma rápida e fácil através de um site. A plataforma possui um catálogo de produtos separados em categorias, como pizzas veganas, vegetarianas e clássicas, além de acompanhamentos e bebidas. Os usuários podem personalizar suas pizzas escolhendo o tamanho e os ingredientes desejados e têm a opção de adicionar outros itens ao seu carrinho de compras. O pagamento pode ser feito através de diversas opções disponíveis na plataforma. Os clientes são notificados quando suas pizzas estão prontas e em trânsito. 
   
 ### Algumas possíveis barreiras para o sucesso do projeto incluem: 
   
@@ -48,7 +48,7 @@ Linguagem de programação: podem ser encontrados problemas maiores do que os pr
    
 ### Algumas possíveis entregas importantes para o sucesso do projeto incluem: 
   
-Desenvolvimento da plataforma: é preciso criar um aplicativo móvel e um site confiáveis e fáceis de usar, que permitam aos clientes fazerem pedidos com facilidade. 
+Desenvolvimento da plataforma: é preciso criar um site confiáveis e fáceis de usar, que permitam aos clientes fazerem pedidos com facilidade. 
 
 Catálogo de produtos: é necessário desenvolver um catálogo de produtos completo e atualizado, que inclua uma ampla variedade de pizzas, acompanhamentos e bebidas. 
 
