@@ -4,7 +4,10 @@
 
 ![image](https://user-images.githubusercontent.com/61256001/234005118-956b82e6-0534-4f5b-894e-a49c3eb959e0.png)
 
-[inserir orçamento total incluindo a margem de riscos]
+| Pacotes dee trabalho | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ***
 #  ***Planejamento de Qualidade***
