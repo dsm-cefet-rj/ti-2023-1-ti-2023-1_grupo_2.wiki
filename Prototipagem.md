@@ -69,6 +69,8 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ### ***Investimento Inicial:***
 R$9.000,00
 
+***
+
 ### ***Despesas:***
 
 ![image](https://user-images.githubusercontent.com/50560204/234016600-694f3ac8-eb6f-4a6b-b008-3d42d627aabe.png)
@@ -82,6 +84,8 @@ R$9.000,00
 
 **Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.**
 
+***
+
 ### ***Fluxo de Caixa para 24 meses:***
 ![image](https://user-images.githubusercontent.com/50560204/234024830-5d263c76-8f4f-400c-a852-b43f96a16cc6.png)
 
@@ -93,6 +97,7 @@ R$9.000,00
 ![image](https://user-images.githubusercontent.com/50560204/234019566-de362863-6083-4e89-9367-e5bc0e936a36.png)
 
 
+***
 
 
 ### ***Índice Benefício-Custo:***
