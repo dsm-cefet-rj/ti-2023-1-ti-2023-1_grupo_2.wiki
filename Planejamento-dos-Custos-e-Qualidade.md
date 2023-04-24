@@ -17,4 +17,4 @@ O controle de qualidade será feito por meio de testes constantes. Cada um dos i
 
 * Os gestores Rafael e João serão responsáveis por testes na entidade Pedido, realiza por Bernardo.
 * O gestor Guilherme será responsável por testes na entidade Item, realizada por Karen
-* O gestor Matheus será responsavél por testes na entidade Carrinhom realizada por Eduardo.
+* O gestor Matheus será responsável por testes na entidade Carrinho realizada por Eduardo.
