@@ -22,7 +22,7 @@ Projeto Pizza & Beer tem como objetivo desenvolver uma plataforma web para facil
 ### Gerência do Projeto
 • GUILHERME FELIPPE DA SILVA BOIKO
 
-• JOAO VICTOR VASCONCELLOS DE SOUSA
+• JOÃO VICTOR VASCONCELLOS DE SOUSA
 
 • MATHEUS PEREIRA DE CARVALHO
 
