@@ -103,6 +103,7 @@ Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcel
 7. Confirmar pedido
 8. Alterar pedido
 9. Alterar item
+
 10.Deletar pedido
 11. Deletar item
 
