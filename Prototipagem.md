@@ -60,7 +60,7 @@ Além desses riscos, existem também riscos relacionados a equipe de projetos qu
 <img width="754" alt="Captura de Tela 2023-04-24 às 14 28 07" src="https://user-images.githubusercontent.com/50560204/234071900-0927f7fc-ede8-4df6-ad76-c0bd1cc00c97.png">
 
 
-## 7. Recursos financeiros pré-aprovados**
+## 7. Recursos financeiros pré-aprovados
 
 ### ***Investimento Inicial:***
 R$9.000,00
