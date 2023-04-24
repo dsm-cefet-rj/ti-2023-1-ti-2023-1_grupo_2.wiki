@@ -57,8 +57,7 @@ De acordo com as informações fornecidas pelo grupo da Pizza & Beer, um dos ris
 Além desses riscos, existem também riscos relacionados a equipe de projetos que são os que mais podem impactar no projeto levando até a um possível cancelamento e encerramento do projeto. Esses riscos incluem principalmente a falta de membros no grupo de desenvolvimento, pois se algum membro da equipe de desenvolvimento vier a desistir do projeto, o impacto seria muito grande, pois a equipe de desenvolvimento seria reduzida em 1/3, o que pode acabar motivando outros membros da equipe de desenvolvimento a desistir também por conta da sobrecarga de trabalho, acarretando assim no possível cancelamento e encerramento do projeto.
 
 ## 6. Resumo do cronograma de marcos
-<img width="753" alt="Captura de Tela 2023-04-24 às 14 27 02" src="https://user-images.githubusercontent.com/50560204/234071689-f4c1be4f-2bf2-472b-8415-426b70ac5493.png">
-
+<img width="754" alt="Captura de Tela 2023-04-24 às 14 28 07" src="https://user-images.githubusercontent.com/50560204/234071900-0927f7fc-ede8-4df6-ad76-c0bd1cc00c97.png">
 
 
 ## 7. Recursos financeiros pré-aprovados**
