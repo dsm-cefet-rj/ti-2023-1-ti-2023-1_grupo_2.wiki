@@ -65,6 +65,10 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ![image](https://user-images.githubusercontent.com/61256001/233988964-87707a86-d832-4505-b9f5-7225dcd10a4b.png)
 
 ## 7. Recursos financeiros pré-aprovados
+
+### ***Investimento Inicial:***
+![image](https://user-images.githubusercontent.com/50560204/234023209-258da03d-9c3e-4cc8-9820-2c77eed073db.png)
+
 ### ***Fluxo de Caixa para 24 meses:***
 ![image](https://user-images.githubusercontent.com/50560204/234016184-b657dfdb-6dbe-4416-a9e0-e116e6b67dba.png)
 
@@ -76,7 +80,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ![image](https://user-images.githubusercontent.com/50560204/234019566-de362863-6083-4e89-9367-e5bc0e936a36.png)
 
 
-### ***Despesas e investimento inicial:***
+### ***Despesas:***
 
 ![image](https://user-images.githubusercontent.com/50560204/234016600-694f3ac8-eb6f-4a6b-b008-3d42d627aabe.png)
 
