@@ -72,10 +72,14 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 
 ![image](https://user-images.githubusercontent.com/50560204/234016600-694f3ac8-eb6f-4a6b-b008-3d42d627aabe.png)
 
+
+
 ![image](https://user-images.githubusercontent.com/50560204/234016803-74f9904f-e243-4357-b23b-518c420fa600.png)
 
 ![image](https://user-images.githubusercontent.com/50560204/234016944-aece5ea3-064e-4036-8202-624edca1dc21.png)
-Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.
+
+
+**Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.**
 
 ## 8. Lista de Partes Interessadas Chave
 ![image](https://user-images.githubusercontent.com/61256001/233992156-b262471c-4c90-4fa1-852a-7d4305720432.png)
