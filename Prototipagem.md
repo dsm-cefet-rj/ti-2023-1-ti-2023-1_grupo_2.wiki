@@ -107,10 +107,12 @@ Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcel
 
 ## 13. Definição de Entidades por Responsável
 ● Pedido - Bernardo
+
 ● Item - Karen
+
 ● Carrinho - Eduardo
 
-##13. Matriz CRUD
+## 14. Matriz CRUD
 
 ![image](https://user-images.githubusercontent.com/61256001/234072839-ceed86c3-093e-4e0d-95a6-ed79d0130de3.png)
 
