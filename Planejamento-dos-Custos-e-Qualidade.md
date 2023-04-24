@@ -6,10 +6,8 @@
 
 | Pacotes de trabalho | R$18.558,00 |
 | ------------- | ------------- |
-| Reserva de contigência - 10% | R$2.041,3 |
-| Linha de base  | R$20.599,3 |
-| Riscos desconhecidos - 10% |  R$2.059,93 |
-| Total do orçameto | 22.659,23 |
+| Reserva de contigência - 10% | R$1.855,8 |
+| Total do orçameto |R$20.413,8|
 ***
 #  ***Planejamento de Qualidade***
 
