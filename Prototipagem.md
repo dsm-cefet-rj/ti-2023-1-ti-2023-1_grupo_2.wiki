@@ -116,6 +116,8 @@ Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcel
 
 ![image](https://user-images.githubusercontent.com/61256001/234072839-ceed86c3-093e-4e0d-95a6-ed79d0130de3.png)
 
+## 15. Matriz Perfil x Funcionalidade
+![image](https://user-images.githubusercontent.com/61256001/234073705-8c9630cb-483a-4be9-9cb5-98ebd41e3e05.png)
 
 
 
