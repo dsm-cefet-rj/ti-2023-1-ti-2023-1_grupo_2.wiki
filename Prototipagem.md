@@ -70,7 +70,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 R$9.000,00
 
 ***
-
+[Fluxo de caixa para 24 meses](https://docs.google.com/spreadsheets/d/1B_TU954LfdV5aKEsgAubsRNKsXFeB-VYk5dHSLVC6MQ/edit#gid=0)
 ### ***Despesas:***
 
 ![image](https://user-images.githubusercontent.com/50560204/234027141-758d2750-3c33-4bc9-860f-a6822ec12c73.png)
