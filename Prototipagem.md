@@ -77,7 +77,7 @@ R$9.000,00
 ***
 
 ### ***Índice Benefício-Custo:***
-O Índice Benefício-Custo é de 2,439812625.
+O Índice Benefício-Custo é de **2,439812625.**
 
 
 ## 8. Lista de Partes Interessadas Chave
