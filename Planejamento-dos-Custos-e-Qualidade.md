@@ -13,4 +13,3 @@
 ***
 #  ***Planejamento de Qualidade***
 
-Incluir diagrama e detalhamento
