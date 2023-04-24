@@ -67,7 +67,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ## 7. Recursos financeiros pré-aprovados
 
 ## 8. Lista de Partes Interessadas Chave
-![image](https://user-images.githubusercontent.com/61256001/233988858-5a5e489d-5fa0-426e-88fc-bc530124ddca.png)
+![image](https://user-images.githubusercontent.com/61256001/233992156-b262471c-4c90-4fa1-852a-7d4305720432.png)
 
 
 ## 9.Requisitos para aprovação do projeto
