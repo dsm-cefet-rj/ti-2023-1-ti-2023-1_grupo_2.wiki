@@ -62,7 +62,7 @@ Além desses riscos, existem também riscos gerais que podem afetar qualquer pro
 Para minimizar esses riscos, é importante que o projeto seja bem planejado e gerenciado desde o início, com a identificação de possíveis problemas e a definição de estratégias para lidar com eles. Além disso, é fundamental que a equipe esteja bem treinada e motivada, e que haja uma comunicação clara e eficiente entre todos os envolvidos no projeto. 
 
 ## 6. Resumo do cronograma de marcos
-![image](https://user-images.githubusercontent.com/61256001/233988964-87707a86-d832-4505-b9f5-7225dcd10a4b.png)
+![image](https://user-images.githubusercontent.com/61256001/234024124-6aa95eb7-8d07-4247-b693-9886f0ab5fdb.png)
 
 ## 7. Recursos financeiros pré-aprovados
 
