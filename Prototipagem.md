@@ -68,6 +68,14 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ### ***Fluxo de Caixa para 24 meses:***
 ![image](https://user-images.githubusercontent.com/50560204/234016184-b657dfdb-6dbe-4416-a9e0-e116e6b67dba.png)
 
+
+### ***Projeção com e sem churn-rate:***
+
+![image](https://user-images.githubusercontent.com/50560204/234018970-fd8e4c61-ff28-4e64-b8ec-da60edf9d40a.png)
+
+![image](https://user-images.githubusercontent.com/50560204/234019137-44806b5c-9fd3-438a-8129-20587be111ed.png)
+
+
 ### ***Despesas e investimento inicial:***
 
 ![image](https://user-images.githubusercontent.com/50560204/234016600-694f3ac8-eb6f-4a6b-b008-3d42d627aabe.png)
