@@ -67,7 +67,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 ## 7. Recursos financeiros pré-aprovados
 
 ### ***Investimento Inicial:***
-![image](https://user-images.githubusercontent.com/50560204/234023209-258da03d-9c3e-4cc8-9820-2c77eed073db.png)
+R$9.000,00
 
 ### ***Fluxo de Caixa para 24 meses:***
 ![image](https://user-images.githubusercontent.com/50560204/234016184-b657dfdb-6dbe-4416-a9e0-e116e6b67dba.png)
