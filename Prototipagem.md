@@ -75,7 +75,7 @@ R$9.000,00
 ***
 
 ### ***Índice Benefício-Custo e Payback:***
-O Índice Benefício-Custo é de **2,439812625.**
+O Índice Benefício-Custo é de **2,515503136.**
 Payback: o período de retorno é por volta do mês 11.
 
 
