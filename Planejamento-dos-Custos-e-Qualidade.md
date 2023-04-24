@@ -11,3 +11,4 @@
 ***
 #  ***Planejamento de Qualidade***
 
+![image](https://user-images.githubusercontent.com/61256001/234101616-acca71cf-61fb-4999-8e50-43e3b3b9d0ef.png)
