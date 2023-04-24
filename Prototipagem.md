@@ -73,7 +73,7 @@ Para minimizar esses riscos, é importante que o projeto seja bem planejado e ge
 
 ![image](https://user-images.githubusercontent.com/50560204/234018970-fd8e4c61-ff28-4e64-b8ec-da60edf9d40a.png)
 
-![image](https://user-images.githubusercontent.com/50560204/234019137-44806b5c-9fd3-438a-8129-20587be111ed.png)
+![image](https://user-images.githubusercontent.com/50560204/234019566-de362863-6083-4e89-9367-e5bc0e936a36.png)
 
 
 ### ***Despesas e investimento inicial:***
