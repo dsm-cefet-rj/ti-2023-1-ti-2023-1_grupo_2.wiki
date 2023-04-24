@@ -1,7 +1,7 @@
 ## 1. Propósito do projeto
 A empresa vem percebendo um grande aumento do número de pedidos, então como a demanda tem aumentado o sistema manual de pedidos se torna confuso e ineficiente, pois a empresa teria de ter uma quantidade grande de atendentes e telefones para que todos os clientes pudessem fazer os pedidos. Partindo desse princípio, uma solução é o desenvolvimento de uma plataforma web para facilitar o recebimento e armazenamento dos pedidos, podendo registrar tudo de maneira mais rápida e eficiente. Com a plataforma online os clientes podem fazer os pedidos sem que tenham que falar com um atendente, isso gera mais rapidez e fluidez no recebimento de pedidos.
 
-## 2.Objetivos de Projeto Mensuráveis e Critérios de Sucesso Relacionados
+## 2. Objetivos de Projeto Mensuráveis e Critérios de Sucesso Relacionados
  
 ### Objetivos:  
  
@@ -19,7 +19,7 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
  
  
 
-## 3.Requisitos de alto nível
+## 3. Requisitos de alto nível
 -O sistema deve permitir que os clientes realizem pedidos de pizza por meio de uma interface intuitiva e fácil de usar. 
 
 -O sistema deve permitir que os clientes selecionem o tamanho da pizza, o tipo de massa, o molho e os ingredientes adicionais. 
@@ -33,7 +33,7 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
 -O sistema deve ser compatível com dispositivos móveis e navegadores web populares. 
 
 
-## 4.Descrição do Projeto de Alto Nível, Limites e Principais Entregáveis
+## 4. Descrição do Projeto de Alto Nível, Limites e Principais Entregáveis
 
 ### Descrição do Projeto: 
 A Pizza&Beer DuKaharioca é uma plataforma de delivery de pizzas que visa oferecer um serviço de qualidade para os clientes, permitindo que eles encomendem suas pizzas favoritas de forma rápida e fácil através de um site. A plataforma possui um catálogo de produtos separados em categorias, como pizzas veganas, vegetarianas e clássicas, além de acompanhamentos e bebidas. Os usuários podem personalizar suas pizzas escolhendo o tamanho e os ingredientes desejados e têm a opção de adicionar outros itens ao seu carrinho de compras. O pagamento pode ser feito através de diversas opções disponíveis na plataforma. Os clientes são notificados quando suas pizzas estão prontas e em trânsito. 
@@ -52,7 +52,7 @@ Catálogo de produtos: é necessário desenvolver um catálogo de produtos compl
 
 Processo de pagamento: é importante ter um processo de pagamento seguro e fácil de usar, que permita aos clientes escolherem entre diversas opções. 
 
-## 5.Risco geral do projeto
+## 5. Risco geral do projeto
 De acordo com as informações fornecidas pelo grupo da Pizza & Beer, um dos riscos seria a possibilidade de o software ser introduzido com falhas que comprometam seu funcionamento adequado, como bugs no site ou até mesmo problemas com as telas essenciais para funcionamento do projeto, o que poderia prejudicar a satisfação do cliente e impactar negativamente os resultados do projeto. Além disso, outra ameaça seria a possibilidade de as entidades não ficarem completas dentro do cronograma estabelecido, o que poderia resultar no fracasso do projeto como um todo, pois não é seria aceitável a entrega de um software incompleto. Portanto, é importante que a equipe esteja preparada para identificar e gerenciar esses riscos de forma eficaz durante todo o ciclo de vida do projeto. Portanto, é importante que a equipe de desenvolvimento em conjunto com a equipe de gerência estejam atentas e preparadas para identificar os riscos gerencia-los e encontrar a melhor maneiro de resolvê-los sem impactar na entrega do produto final.
 
 Além desses riscos, existem também riscos relacionados a equipe de projetos que são os que mais podem impactar no projeto levando até a um possível cancelamento e encerramento do projeto. Esses riscos incluem principalmente a falta de membros no grupo de desenvolvimento, pois se algum membro da equipe de desenvolvimento vier a desistir do projeto, o impacto seria muito grande, pois a equipe de desenvolvimento seria reduzida em 1/3, o que pode acabar motivando outros membros da equipe de desenvolvimento a desistir também por conta da sobrecarga de trabalho, acarretando assim no possível cancelamento e encerramento do projeto.
@@ -82,13 +82,13 @@ O Índice Benefício-Custo é de **2,439812625.**
 ![image](https://user-images.githubusercontent.com/61256001/233992156-b262471c-4c90-4fa1-852a-7d4305720432.png)
 
 
-## 9.Requisitos para aprovação do projeto
+## 9. Requisitos para aprovação do projeto
 Para que o projeto seja aprovado, esse deverá ser testado tanto pela equipe de desenvolvimento tanto pela equipe de gerência e somente será aprovado se as principais funcionalidades do projeto estiverem funcionando corretamente. Essas funcionalidades são: O usuário deverá ser capaz de se cadastrar e efetuar o login, montar a pizza com os ingredientes desejados (durante a fase de testes serão testados todos os ingredientes), revisar item no carrinho, realizar o pagamento e acompanhar o andamento do pedido (ex: aceitação do pedido, pedido em preparo e pedido saiu para entrega).
 
-## 10.Critérios de Saída do Projeto
+## 10. Critérios de Saída do Projeto
 No caso do projeto Pizza & Beer, o critério de saída do projeto seria o encerramento da equipe de desenvolvimento por meio de trancamento ou desistência da disciplina por parte da maioria dos integrantes do projeto. 
 
-## 11.Gerente de projetos
+## 11. Gerente de projetos
 Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcellos de Souza e Matheus Pereira de Carvalho. Temos a responsabilidade de gerenciar o projeto através de sprints semanais acompanhar o desenvolvimento do projeto e avaliar a qualidade do projeto para garantir um produto funcional e com erros minimizados. Nesse projeto a autoridade fica limitada a acompanhamento e aprovação por meio de testes de qualidade, pois deve-se avaliar se os prazos estão sendo cumpridos e se ao final do projeto os requisitos de aprovação foram alcançados (presente no item 9). Os gerentes de projetos não têm autoridade sobre a equipe de desenvolvimento nesse projeto, há apenas uma orientação baseada nos prazos.
 
 
