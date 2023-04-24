@@ -92,6 +92,28 @@ No caso do projeto Pizza & Beer, o critério de saída do projeto seria o encerr
 ## 11. Gerente de projetos
 Rafael Chagas Carvalho, Guilherme Felippe da Silva Boiko, João Victor Vasconcellos de Souza e Matheus Pereira de Carvalho. Temos a responsabilidade de gerenciar o projeto através de sprints semanais acompanhar o desenvolvimento do projeto e avaliar a qualidade do projeto para garantir um produto funcional e com erros minimizados. Nesse projeto a autoridade fica limitada a acompanhamento e aprovação por meio de testes de qualidade, pois deve-se avaliar se os prazos estão sendo cumpridos e se ao final do projeto os requisitos de aprovação foram alcançados (presente no item 9). Os gerentes de projetos não têm autoridade sobre a equipe de desenvolvimento nesse projeto, há apenas uma orientação baseada nos prazos.
 
+## 12. Priorização de Requisitos (sem contar Login)
+1. Criar pedido
+2. Criar item
+3. Criar carrinho
+4. Alterar item de carrinho
+5. Confirmar carrinho
+6. Retirar produto do carrinho
+7. Confirmar pedido
+8. Alterar pedido
+9. Alterar item
+10.Deletar pedido
+11. Deletar item
+
+## 13. Definição de Entidades por Responsável
+● Pedido - Bernardo
+● Item - Karen
+● Carrinho - Eduardo
+
+##13. Matriz CRUD
+
+![image](https://user-images.githubusercontent.com/61256001/234072839-ceed86c3-093e-4e0d-95a6-ed79d0130de3.png)
+
 
 
 
