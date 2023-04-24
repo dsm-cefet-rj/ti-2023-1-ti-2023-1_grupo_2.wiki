@@ -73,13 +73,10 @@ R$9.000,00
 
 ### ***Despesas:***
 
-![image](https://user-images.githubusercontent.com/50560204/234016600-694f3ac8-eb6f-4a6b-b008-3d42d627aabe.png)
+![image](https://user-images.githubusercontent.com/50560204/234027141-758d2750-3c33-4bc9-860f-a6822ec12c73.png)
 
 
 
-![image](https://user-images.githubusercontent.com/50560204/234016803-74f9904f-e243-4357-b23b-518c420fa600.png)
-
-![image](https://user-images.githubusercontent.com/50560204/234016944-aece5ea3-064e-4036-8202-624edca1dc21.png)
 
 
 **Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.**
@@ -87,14 +84,12 @@ R$9.000,00
 ***
 
 ### ***Fluxo de Caixa para 24 meses:***
-![image](https://user-images.githubusercontent.com/50560204/234024830-5d263c76-8f4f-400c-a852-b43f96a16cc6.png)
+
 
 
 ### ***Projeção com e sem churn-rate:***
 
-![image](https://user-images.githubusercontent.com/50560204/234018970-fd8e4c61-ff28-4e64-b8ec-da60edf9d40a.png)
 
-![image](https://user-images.githubusercontent.com/50560204/234019566-de362863-6083-4e89-9367-e5bc0e936a36.png)
 
 
 ***
@@ -102,7 +97,7 @@ R$9.000,00
 
 ### ***Índice Benefício-Custo:***
 
-![image](https://user-images.githubusercontent.com/50560204/234018342-89099595-121d-482f-a655-4fd93425684c.png)
+
 
 ## 8. Lista de Partes Interessadas Chave
 ![image](https://user-images.githubusercontent.com/61256001/233992156-b262471c-4c90-4fa1-852a-7d4305720432.png)
