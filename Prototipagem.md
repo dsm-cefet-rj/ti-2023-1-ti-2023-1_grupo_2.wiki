@@ -74,11 +74,11 @@ R$9.000,00
 [Fluxo pizzaria](https://docs.google.com/spreadsheets/d/1B_TU954LfdV5aKEsgAubsRNKsXFeB-VYk5dHSLVC6MQ/edit#gid=0)
 
 ***Para o Custo de aquisição de clientes, consideramos o valor do marketing de acordo com o Google Ads. O valor dos produtos está relacionado ao custo de produzir uma pizza de acordo com os valores atuais de inflação.**
-
+***A taxa SELIC considerada foi de 13,75%.**
 ***
 
 ### ***Índice Benefício-Custo:***
-[inserir]
+O Índice Benefício-Custo é de 2,439812625.
 
 
 ## 8. Lista de Partes Interessadas Chave
