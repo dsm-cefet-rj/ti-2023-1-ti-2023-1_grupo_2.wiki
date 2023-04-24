@@ -15,6 +15,6 @@
 
 O controle de qualidade será feito por meio de testes constantes. Cada um dos integrantes da equipe de gestão será responsável pelo teste de determinadas entidades no software.
 
-* Os gestores Rafael e JOão serão responsáveis por testes na entidade Pedido, realiza por Bernardo.
+* Os gestores Rafael e João serão responsáveis por testes na entidade Pedido, realiza por Bernardo.
 * O gestor Guilherme será responsável por testes na entidade Item, realizada por Karen
 * O gestor Matheus será responsavél por testes na entidade Carrinhom realizada por Eduardo.
