@@ -1,4 +1,4 @@
-# ***Cronograma ***
+# Cronograma 
 
 
 ![Screenshot from 2023-04-22 18-21-31](https://user-images.githubusercontent.com/61256001/233807111-dd54320c-190f-41f7-8ee3-9f24778cb7fc.png)
