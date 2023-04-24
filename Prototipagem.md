@@ -1,11 +1,10 @@
-## 1. Propósito do projeto
-A empresa vem percebendo um grande aumento do número de pedidos, então como a demanda tem aumentado o sistema manual de pedidos se torna confuso e ineficiente, pois a empresa teria de ter uma quantidade grande de atendentes e telefones para que todos os clientes pudessem fazer os pedidos. Partindo desse princípio, uma solução é o desenvolvimento de uma plataforma web para facilitar o recebimento e armazenamento dos pedidos, podendo registrar tudo de maneira mais rápida e eficiente. Com a plataforma online os clientes podem fazer os pedidos sem que tenham que falar com um atendente, isso gera mais rapidez e fluidez no recebimento de pedidos.
 
-## 2. Objetivos de Projeto Mensuráveis e Critérios de Sucesso Relacionados
+## 1. Propósito, Objetivos de Projeto Mensuráveis e Critérios de Sucesso Relacionados
  
-### Objetivos:  
+### Propósito e Objetivos:  
  
-Desenvolvimento de um software que permita aos clientes de uma pizzaria realizarem seus pedidos através de uma plataforma acessível via computador e que gere uma melhor recebimento dos pedidos pela pizzaria. 
+Pizza&Beer DuhKarioca é uma plataforma de delivery que permite aos clientes de uma pizzaria realizarem seus pedidos através de uma plataforma acessível via computador ou aplicativo móvel. O desenvolvimento do software facilitará o recebimento e armazenamento dos pedidos, permitindo que tudo seja registrado de maneira mais rápida e eficiente. Com a plataforma online, os clientes podem fazer pedidos sem precisar falar com um atendente, o que gera mais rapidez e fluidez no processo de recebimento de pedidos.
+
  
 ### Critérios de sucesso:  
  
