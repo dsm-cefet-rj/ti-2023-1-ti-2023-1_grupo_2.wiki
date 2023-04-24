@@ -15,7 +15,7 @@ Desenvolvimento de um software que permita aos clientes de uma pizzaria realizar
 
 -Acessibilidade: a plataforma é acessível através de navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente.
 
-- Todos os requisitos de alto nível devem estar presentes e implementados no sistema.
+-Todos os requisitos de alto nível devem estar presentes e implementados no sistema.
  
  
 
