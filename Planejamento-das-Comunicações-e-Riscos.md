@@ -16,6 +16,8 @@ Todos os participantes devem se manter cientes das informações passadas no can
 
 É importante que nas reuniões ao vivo no CEFET, as informações sejam anotadas/gravadas para posterior consulta
 
+***
+
 ![Screenshot from 2023-04-23 18-43-06](https://user-images.githubusercontent.com/61256001/233867822-97c4bb98-2ab1-440e-adcf-0fc62a793a3e.png)
 
 
