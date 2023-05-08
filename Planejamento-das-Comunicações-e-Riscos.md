@@ -23,14 +23,11 @@ Todos os participantes devem se manter cientes das informações passadas no can
 
 # Riscos
 
-## EAR
-![Screenshot from 2023-04-23 18-39-33](https://user-images.githubusercontent.com/61256001/233867646-4e2ecd90-539d-4435-a5f1-85c72d4eb5d7.png)
-
 ## Probabilidade e Impacto
-![Screenshot from 2023-04-23 18-40-25](https://user-images.githubusercontent.com/61256001/233867696-0539961c-3e3d-4ca5-940e-94b73e5fda51.png)
+![image](https://user-images.githubusercontent.com/61256001/236838815-32aa9b46-f47a-4048-a3de-7cfc7e73a92e.png)
 
 ## Análise Qualitativa de Risco
-![quantitativo](https://user-images.githubusercontent.com/50560204/234134869-d65aebe8-8fc3-41dc-8aef-8994e902f983.png)
+![image](https://user-images.githubusercontent.com/61256001/236839302-fa06105d-771a-486d-9a62-725c0068aad0.png)
 
 ## Análise Quantitativa de Risco
-![quantitativo](https://user-images.githubusercontent.com/50560204/234134163-63cbd438-9a6c-4c68-a18a-ee20d7820d98.png)
+![image](https://user-images.githubusercontent.com/61256001/236839190-eb56931f-ef9e-45c5-8d56-ef339420893c.png)
