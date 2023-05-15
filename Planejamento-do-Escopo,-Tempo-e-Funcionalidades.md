@@ -12,23 +12,23 @@
 ![Screenshot from 2023-04-23 18-35-44](https://user-images.githubusercontent.com/61256001/233867504-84b95787-a10e-4e10-a3a8-a5a4d7d6c29d.png)
 
 # ***Priorização de Requisitos (sem contar Login)***
-1. Criar pedido
-2. Criar item
+1. Criar produto
+2. Criar Ingrediente
 3. Criar carrinho
-4. Alterar item de carrinho
+4. Alterar Ingrediente de carrinho
 5. Confirmar carrinho
 6. Retirar produto do carrinho
-7. Confirmar pedido
-8. Alterar pedido
-9. Alterar item
-10. Deletar pedido
+7. Confirmar produto
+8. Alterar produto
+9. Alterar Ingrediente
+10. Deletar produto
 
-11. Deletar item
+11. Deletar Ingrediente
 
 # ***Definição de Entidades por Responsável***
-● Pedido - Bernardo
+● produto - Bernardo
 
-● Item - Karen
+● Ingrediente - Karen
 
 ● Carrinho - Eduardo
 
