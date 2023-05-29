@@ -34,5 +34,5 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 ### Report de Qualidade - 29/05/2023
 
-Foram realizados os testes exploratórios semanais nos componentes desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. 
+Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. Não houveram bugs relacionados aos componentes dessa semana.
 
