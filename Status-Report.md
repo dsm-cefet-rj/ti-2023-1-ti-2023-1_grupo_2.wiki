@@ -13,7 +13,10 @@
 
 # **Status Report 22/05** 
 
-***
+### Report de Custos - 22/05/2023
+
+ 
+<img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
 # **Status Report 29/05** 
 
@@ -33,7 +36,3 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 Foram realizados os testes exploratórios semanais nos componentes desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. 
 
-### Report de Custos - 29/05/2023
-
- 
-<img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
