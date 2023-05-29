@@ -26,8 +26,8 @@
 
 Data | Meio de comunicação | Motivo | Integrantes
 -- | -- | -- | --
-24/05/2023 | CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana | Grupo de PSW e Gerencia
-27/05/2023 | Microsoft Teams | Atualização sobre o andamento do back-end e finalização desse pacote de trabalho. | Grupo de PSW e Gerencia
+24/05/2023 | Ao vivo, CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana. Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Grupo de PSW e Gerencia
+
 
 ### Report de Qualidade - 29/05/2023
 
