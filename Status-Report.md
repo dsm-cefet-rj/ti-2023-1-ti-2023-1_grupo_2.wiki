@@ -30,3 +30,5 @@ Data | Meio de comunicação | Motivo | Integrantes
 27/05/2023 | Microsoft Teams | Atualização sobre o andamento do back-end e finalização desse pacote de trabalho. | Grupo de PSW e Gerencia
 
 ### Report de Qualidade - 29/05/2023
+
+Foram realizados os testes exploratórios semanais nos componentes desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. 
