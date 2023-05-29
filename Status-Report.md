@@ -5,8 +5,9 @@
 [Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
 
 ***
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/8b48f072-9c92-418e-80dc-6e4fd731dcaa)
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/9cd4584e-5e56-4a77-8058-ad1def012423)
+![sp15](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/9369dfcb-9284-475e-90ad-485861931c85)
+![sp152](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/033164c7-3702-4221-b543-b54b99a80d3b)
+
 
 ***
 
@@ -16,11 +17,16 @@
 
 # **Status Report 29/05** 
 
-Report de Comunicações 29/05/2023
+![sp29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/d0bd98a5-5e2e-476d-a9b5-c2005527ea79)
+![sp292](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ce9edafb-10c4-40dc-88bd-9e97ad8ca838)
+
+
+
+### Report de Comunicações - 29/05/2023
 
 Data | Meio de comunicação | Motivo | Integrantes
 -- | -- | -- | --
 24/05/2023 | CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana | Grupo de PSW e Gerencia
 27/05/2023 | Microsoft Teams | Atualização sobre o andamento do back-end e finalização desse pacote de trabalho. | Grupo de PSW e Gerencia
 
-
+### Report de Qualidade - 29/05/2023
