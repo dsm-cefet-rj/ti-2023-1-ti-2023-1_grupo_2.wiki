@@ -15,3 +15,12 @@
 ***
 
 # **Status Report 29/05** 
+
+Report de Comunicações 29/05/2023
+
+Data | Meio de comunicação | Motivo | Integrantes
+-- | -- | -- | --
+24/05/2023 | CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana | Grupo de PSW e Gerencia
+27/05/2023 | Microsoft Teams | Atualização sobre o andamento do back-end e finalização desse pacote de trabalho. | Grupo de PSW e Gerencia
+
+
