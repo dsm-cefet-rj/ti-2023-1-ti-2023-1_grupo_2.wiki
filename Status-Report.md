@@ -57,3 +57,6 @@ A equipe de GPTI realiza testes semanais na aplicação para visualizar o andame
 
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/b64a79e7-ac06-418b-bee4-8249e9ef4fbd)
 
+
+*Report de Risco*
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
