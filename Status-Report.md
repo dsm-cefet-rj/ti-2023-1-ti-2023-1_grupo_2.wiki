@@ -1,12 +1,3 @@
-# **Status Report 12/06** 
-
-***
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ab8c7137-d230-4930-a01b-cdb49d04223a)
-
-*Report de Comunicação*
-
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/bcd46764-5221-4a53-a5d0-7435a921a7d5)
-
 # **Status Report 15/05** 
 
 ***
@@ -44,4 +35,25 @@ Data | Meio de comunicação | Motivo | Integrantes
 ### Report de Qualidade - 29/05/2023
 
 Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. Não houveram bugs relacionados aos componentes dessa semana.
+
+# **Status Report 12/06** 
+
+***
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ab8c7137-d230-4930-a01b-cdb49d04223a)
+
+*Report de Comunicação*
+
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/bcd46764-5221-4a53-a5d0-7435a921a7d5)
+
+*Report de Qualidade*
+
+A equipe de GPTI realiza testes semanais na aplicação para visualizar o andamento do projeto. Porém, como não houveram demais atualizações do projeto na parte de Back-end, a realização do teste continua no mesmo status da semana passada.
+       
+      - Telas do Front-end estão corretas e funcionando conforme o planejado.
+      - O projeto ainda continua sem integração com o servidor, gerando uma aplicação sem funcionalidades aparentes.
+
+
+*Matriz de Engajamento*
+
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/b64a79e7-ac06-418b-bee4-8249e9ef4fbd)
 
