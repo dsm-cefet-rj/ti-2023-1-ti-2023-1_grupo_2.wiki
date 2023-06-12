@@ -1,3 +1,8 @@
+# **Status Report 12/06** 
+
+***
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ab8c7137-d230-4930-a01b-cdb49d04223a)
+
 # **Status Report 15/05** 
 
 ***
