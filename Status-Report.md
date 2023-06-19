@@ -1,3 +1,5 @@
+
+![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
 # **Status Report 15/05** 
 
 ***
@@ -14,12 +16,12 @@
 # **Status Report 22/05** 
 
 ### Report de Custos - 22/05/2023
-
+![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
  
 <img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
 # **Status Report 29/05** 
-
+![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
 ![sp29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/d0bd98a5-5e2e-476d-a9b5-c2005527ea79)
 ![sp292](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ce9edafb-10c4-40dc-88bd-9e97ad8ca838)
 
