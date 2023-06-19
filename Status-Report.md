@@ -1,5 +1,5 @@
 
-![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
+
 # **Status Report 15/05** 
 
 ***
@@ -21,9 +21,11 @@
 <img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
 # **Status Report 29/05** 
-![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
+
 ![sp29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/d0bd98a5-5e2e-476d-a9b5-c2005527ea79)
-![sp292](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ce9edafb-10c4-40dc-88bd-9e97ad8ca838)
+![sp292
+![status 29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/1de16aa3-b405-4220-a138-87a1a1c05748)
+](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ce9edafb-10c4-40dc-88bd-9e97ad8ca838)
 
 
 
@@ -41,7 +43,8 @@ Foram realizados os testes exploratórios semanais nos componentes já desenvolv
 # **Status Report 12/06** 
 
 ***
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ab8c7137-d230-4930-a01b-cdb49d04223a)
+![19 status](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/3b2be1ae-9247-4e93-a5d5-c643dd634bc3)
+
 
 *Report de Comunicação*
 
@@ -62,3 +65,5 @@ A equipe de GPTI realiza testes semanais na aplicação para visualizar o andame
 
 *Report de Risco*
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
+
+# **Status Report 19/06** 
