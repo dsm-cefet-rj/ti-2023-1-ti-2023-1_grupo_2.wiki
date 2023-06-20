@@ -1,4 +1,3 @@
-## Arquitetura As-Is
 ### Análise Estrutural do Código
 O software Projeto Pizza & Beer DUKAHRIOCA utiliza o estilo arquitetural client-server e o padrão de projeto REST API.
 
