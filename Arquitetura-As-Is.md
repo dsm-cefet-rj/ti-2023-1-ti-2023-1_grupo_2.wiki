@@ -32,6 +32,17 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 
 <br/>
 
+### Tabela dos principais componentes acessados no fluxo principal de compra:
+
+| Componente     | Descrição                                                                                                                                                                                                                                                                                                                                    |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CartItem.jsx   | A função desse componente é renderizar as informações de um item específico do carrinho, como o nome do produto, a quantidade e preço. Ele exibe esses detalhes em uma interface de usuário para que os usuários possam ver facilmente o que está no carrinho e fazer ajustes, como alterar a quantidade do item ou removê-lo completamente. |
+| Categories.jsx | Lida com a exibição e manipulação de categorias e é responsável por exibir uma lista de categorias, permitindo que o usuário interaja com elas.                                                                                                                                                                                              |
+| SortPopup.jsx  | Permite ao usuário selecionar um critério de ordenação para uma lista de itens.                                                                                                                                                                                                                                                              |
+| Button.jsx     | Renderiza um botão na interface do usuário, permitindo que os usuários interajam com ele por meio de cliques.                                                                                                                                                                                                                                |
+
+<br/>
+
 ### Padrões de Projeto Encontrados
 Durante a análise de arquitetura as-is alguns padrões de projeto foram encontrados são eles:
 
