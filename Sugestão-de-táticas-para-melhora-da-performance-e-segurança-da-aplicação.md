@@ -1,4 +1,4 @@
-### Performance
+## Performance
 
 
 - **Disponibilizar imagens em formato de última geração**, como webp, ao invés de png ou jpeg, pois possuem maior capacidade de compressão. A aplicação analisada através da ferramenta *Lighthouse* da Google obteve pontuação 52 de 100 em desempenho em dispositivos móveis, e um dos fatores decisivos na pontuação foi o tempo de carregamento das imagens.
@@ -16,7 +16,7 @@
 - **Realizar teste de carga** para verificar o desempenho da aplicação à medida em que a quantidade de acessos aumenta e o limite de acessos simultâneos suportados.
 
 
-### Segurança
+## Segurança
 
 
 > Observação: até o momento em que essa seção do relatório arquitetural encontra-se na etapa de última revisão da escrita (18/06/2023), a aplicação analisada não possui o lado servidor 100% finalizado, logo as sugestões a seguir são indicações gerais e não específicas de melhora
