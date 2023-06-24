@@ -7,26 +7,21 @@
 [Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
 
 ***
-![sp15](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/9369dfcb-9284-475e-90ad-485861931c85)
-![sp152](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/033164c7-3702-4221-b543-b54b99a80d3b)
-
+![status 15](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/71c8b690-ecee-4e2f-b42e-759bc81daad4)
 
 ***
 
 # **Status Report 22/05** 
 
-### Report de Custos - 22/05/2023
-![status 22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/db859f88-1ef6-4621-9804-fbf005f252a5)
- 
+![22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/8af3217e-41a4-428e-a72f-6329bd011d71)
+
+
+ ### Report de Custos - 22/05/2023
 <img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
 # **Status Report 29/05** 
 
-![sp29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/d0bd98a5-5e2e-476d-a9b5-c2005527ea79)
-![sp292
-![status 29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/1de16aa3-b405-4220-a138-87a1a1c05748)
-](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/ce9edafb-10c4-40dc-88bd-9e97ad8ca838)
-
+![29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/af75638c-191a-41e7-ae3d-b9cf2d730a75)
 
 
 ### Report de Comunicações - 29/05/2023
