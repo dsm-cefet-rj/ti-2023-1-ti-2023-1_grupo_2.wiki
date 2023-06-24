@@ -42,8 +42,11 @@ Foram realizados os testes exploratórios semanais nos componentes já desenvolv
 
 
 *Report de Comunicação*
+Data | Meio de comunicação | Motivo | Integrantes
+-- | -- | -- | --
+11/06/2023 | Teams |  Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Guilherme Boiko (Gerência), Matheus Pereira (Gerência) e Eduardo Freitas (PSW)
 
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/bcd46764-5221-4a53-a5d0-7435a921a7d5)
+
 
 *Report de Qualidade*
 
@@ -57,6 +60,16 @@ A equipe de GPTI realiza testes semanais na aplicação para visualizar o andame
 
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/b64a79e7-ac06-418b-bee4-8249e9ef4fbd)
 
+Parte interessada | Desinformada | Neutra | Apoiadora | Lidera | Equipe
+-- | -- | -- | -- | -- | -- |
+EDUARDO DE FREITAS LOURENÇO FRANCISCO|    |    |  C D | | PSW
+KAREN SA DE SOUZA OLIVEIRA |    |    |  C D | | PSW
+BERNARDO SILVEIRA DE MACEDO |    |    |    | C D | PSW
+GUILHERME FELIPPE DA SILVA BOIKO|    |    |  C D || Gerência
+MATHEUS PEREIRA DE CARVALHO|    |    |   | C D | Gerência
+RAFAEL CHAGAS CARVALHO |    |    |  C D| | Gerência
+JOÃO VICTOR VASCONCELLOS DE SOUZA|    |    |  C D| | Gerência
+DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 
 *Report de Risco*
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
