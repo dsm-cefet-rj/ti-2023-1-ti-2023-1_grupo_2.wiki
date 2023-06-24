@@ -14,6 +14,8 @@
  ### Report de Custos - 22/05/23
 <img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
+***
+
 # **Status Report 29/05/23** 
 
 ![29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/af75638c-191a-41e7-ae3d-b9cf2d730a75)
@@ -30,10 +32,12 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. Não houveram bugs relacionados aos componentes dessa semana.
 
+***
+
 # **Status Report 12/06/23** 
 
-***
-![19 status](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/3b2be1ae-9247-4e93-a5d5-c643dd634bc3)
+![12](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/c1f9aca5-7083-4a24-8197-441b0360bc04)
+
 
 
 ### Report de Comunicação 12/06/23
@@ -72,6 +76,7 @@ DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 ### Report de Risco 12/06/23
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
 
+***
 # **Status Report 19/06/23** 
 
 
