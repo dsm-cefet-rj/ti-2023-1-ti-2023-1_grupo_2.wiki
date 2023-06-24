@@ -1,54 +1,49 @@
 
-
-# **Status Report 15/05** 
-
 ***
+# **Status Report 15/05/23** 
 
-[Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
-
-***
 ![status 15](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/71c8b690-ecee-4e2f-b42e-759bc81daad4)
 
 ***
 
-# **Status Report 22/05** 
+# **Status Report 22/05/23** 
 
 ![22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/8af3217e-41a4-428e-a72f-6329bd011d71)
 
 
- ### Report de Custos - 22/05/2023
+ ### Report de Custos - 22/05/23
 <img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
-# **Status Report 29/05** 
+# **Status Report 29/05/23** 
 
 ![29](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/af75638c-191a-41e7-ae3d-b9cf2d730a75)
 
 
-### Report de Comunicações - 29/05/2023
+### Report de Comunicações - 29/05/23
 
 Data | Meio de comunicação | Motivo | Integrantes
 -- | -- | -- | --
-24/05/2023 | Ao vivo, CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana. Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Grupo de PSW e Gerencia
+24/05/23 | Ao vivo, CEFET | Dúvidas corriqueiras relacionadas ao formato das reuniões e combinar um horário mais flexível para essa semana. Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Grupo de PSW e Gerencia
 
 
-### Report de Qualidade - 29/05/2023
+### Report de Qualidade - 29/05/23
 
 Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. Não houveram bugs relacionados aos componentes dessa semana.
 
-# **Status Report 12/06** 
+# **Status Report 12/06/23** 
 
 ***
 ![19 status](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/3b2be1ae-9247-4e93-a5d5-c643dd634bc3)
 
 
-*Report de Comunicação*
+### Report de Comunicação 12/06/23
 Data | Meio de comunicação | Motivo | Integrantes
 -- | -- | -- | --
 11/06/2023 | Teams |  Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Guilherme Boiko (Gerência), Matheus Pereira (Gerência) e Eduardo Freitas (PSW)
 
 
 
-*Report de Qualidade*
+### Report de Qualidade 12/06/23
 
 A equipe de GPTI realiza testes semanais na aplicação para visualizar o andamento do projeto. Porém, como não houveram demais atualizações do projeto na parte de Back-end, a realização do teste continua no mesmo status da semana passada.
        
@@ -56,9 +51,10 @@ A equipe de GPTI realiza testes semanais na aplicação para visualizar o andame
       - O projeto ainda continua sem integração com o servidor, gerando uma aplicação sem funcionalidades aparentes.
 
 
-*Matriz de Engajamento*
+### Matriz de Engajamento 12/06/23
 
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/b64a79e7-ac06-418b-bee4-8249e9ef4fbd)
+**C - SITUAÇÃO CORRENTE**
+**D - SITUAÇÃO DESEJADA**
 
 Parte interessada | Desinformada | Neutra | Apoiadora | Lidera | Equipe
 -- | -- | -- | -- | -- | -- |
@@ -71,7 +67,15 @@ RAFAEL CHAGAS CARVALHO |    |    |  C D| | Gerência
 JOÃO VICTOR VASCONCELLOS DE SOUZA|    |    |  C D| | Gerência
 DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 
-*Report de Risco*
+**C - SITUAÇÃO CORRENTE**
+**D - SITUAÇÃO DESEJADA**
+### Report de Risco 12/06/23
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
 
-# **Status Report 19/06** 
+# **Status Report 19/06/23** 
+
+
+
+
+***
+[Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
