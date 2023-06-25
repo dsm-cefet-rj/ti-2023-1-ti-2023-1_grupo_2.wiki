@@ -57,6 +57,7 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 | Cronograma | Atraso no cronograma |
 | Qualidade | Esperado |
 | Comunicação | Boa frequência | 
+| Sobre o Projeto | Alcançou a expectativa | 
 ***
 
 # Encerramento do projeto
