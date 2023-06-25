@@ -28,8 +28,26 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 | Todos os requisitos de alto nível devem estar presentes e implementados no sistema | Métricas de Qualidade | O projeto não foi finalizado com os seguintes requisitos de alto nível: que os clientes paguem pelos seus pedidos, que o sistema armazene os dados dos clientes, como endereço, informações de pagamento e histórico de pedido |
 
 ## Desempenho orçamentário
-## Desempenho do cronograma
-## Desempenho de qualidade
+| Itens do Orçamento  | Estimativa | Realidade | Dispesas Planejadas
+| ------------- | ------------- | ------------- | --------------- |
+| ------------- | ------------- | ------------- | --------------- |
+| ------------- | ------------- | ------------- | --------------- |
+| ------------- | ------------- | ------------- | --------------- |
+
+## Desempenho do Cronograma
+| Marcos  | Estimativa | Realidade  | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
+
+
+## Desempenho de Qualidade
+| Plano de Qualidade  |  |   | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | 
 ## Satisfação do cliente
 
 ***
