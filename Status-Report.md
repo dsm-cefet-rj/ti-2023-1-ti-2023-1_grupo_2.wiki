@@ -74,7 +74,6 @@ DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 **C - SITUAÇÃO CORRENTE**
 **D - SITUAÇÃO DESEJADA**
 ### Report de Risco 12/06/23
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
 
 Numero do risco | Descrição do risco identificado | Plano de Ação | Situação Atual 
 -- | -- | -- | -- |
@@ -83,7 +82,7 @@ Numero do risco | Descrição do risco identificado | Plano de Ação | Situaç�
 3 | Software introduzido com erros na entrega | Cada fase do projeto a equipe de gerência deverá verificar a qualidade do software | O projeto não encontra-se completo no momento, foram encontradas partes faltando nos testes, estamos aguardando a solução da equipe de psw.
 4 | descumprir o cronograma por atraso na entrega | Promover reuniões para alinhar horas extras com a equipe de psw | A reunião foi realizada e a equipe de psw encontra-se fazendo horas a mais para conseguir finalizar o projeto.
 5 | Orçamento insuficiente | Revisão do plano de orçamento e diminuição dos custos | Não houve problemas com o orçamento.
-6 | Problemas com computadores e equipamentos | Utilização dos laboratórios do CEFET para realização das atividades. 
+6 | Problemas com computadores e equipamentos | Utilização dos laboratórios do CEFET para realização das atividades | Não houveram problemas com equipamentos.
 
 
 ***
