@@ -75,14 +75,14 @@ DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 **D - SITUAÇÃO DESEJADA**
 ### Report de Risco 12/06/23
 
-Numero do risco | Descrição do risco identificado | Plano de Ação | Situação Atual 
--- | -- | -- | -- |
-1 | Desencontro de informações, quando houver erro no entendimento entre as partes | Revalidar as informações validadas, confirmando com a equipe de PSW | Todas as informações estão sendo esclarecidas com as reuniões semanais.
-2 | Falta de mão de obra, caso um membro da equipe saia do projeto | Retirar ou redistribuir a entidade faltante | A entidade ingredientes está atrasada e aguardando a conclusão pela equipe de psw. A eventual retirada dessa entidade poderá ocorrer caso não seja entregue.
-3 | Software introduzido com erros na entrega | Cada fase do projeto a equipe de gerência deverá verificar a qualidade do software | O projeto não encontra-se completo no momento, foram encontradas partes faltando nos testes, estamos aguardando a solução da equipe de psw.
-4 | descumprir o cronograma por atraso na entrega | Promover reuniões para alinhar horas extras com a equipe de psw | A reunião foi realizada e a equipe de psw encontra-se fazendo horas a mais para conseguir finalizar o projeto.
-5 | Orçamento insuficiente | Revisão do plano de orçamento e diminuição dos custos | Não houve problemas com o orçamento.
-6 | Problemas com computadores e equipamentos | Utilização dos laboratórios do CEFET para realização das atividades | Não houveram problemas com equipamentos.
+Numero do risco | Descrição do risco identificado | Plano de Ação | Situação Atual | situação do plano
+-- | -- | -- | -- | -- |
+1 | Desencontro de informações, quando houver erro no entendimento entre as partes | Revalidar as informações validadas, confirmando com a equipe de PSW | Todas as informações estão sendo esclarecidas com as reuniões semanais | Efetivo
+2 | Falta de mão de obra, caso um membro da equipe saia do projeto | Retirar ou redistribuir a entidade faltante | A entidade ingredientes está atrasada e aguardando a conclusão pela equipe de psw. A eventual retirada dessa entidade poderá ocorrer caso não seja entregue | Efetivo
+3 | Software introduzido com erros na entrega | Cada fase do projeto a equipe de gerência deverá verificar a qualidade do software | O projeto não encontra-se completo no momento, foram encontradas partes faltando nos testes, estamos aguardando a solução da equipe de psw | Pouco efetivo
+4 | descumprir o cronograma por atraso na entrega | Promover reuniões para alinhar horas extras com a equipe de psw | A reunião foi realizada e a equipe de psw encontra-se fazendo horas a mais para conseguir finalizar o projeto | Pouco efetivo
+5 | Orçamento insuficiente | Revisão do plano de orçamento e diminuição dos custos | Não houve problemas com o orçamento | Efetivo
+6 | Problemas com computadores e equipamentos | Utilização dos laboratórios do CEFET para realização das atividades | Não houveram problemas com equipamentos | Efetivo
 
 
 ***
