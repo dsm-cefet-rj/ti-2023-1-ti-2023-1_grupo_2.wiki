@@ -28,18 +28,19 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 | Todos os requisitos de alto nível devem estar presentes e implementados no sistema | Métricas de Qualidade | O projeto não foi finalizado com os seguintes requisitos de alto nível: que os clientes paguem pelos seus pedidos, que o sistema armazene os dados dos clientes, como endereço, informações de pagamento e histórico de pedido |
 
 ## Desempenho orçamentário
-| Itens do Orçamento  | Estimativa | Realidade | Dispesas Planejadas
-| ------------- | ------------- | ------------- | --------------- |
-| ------------- | ------------- | ------------- | --------------- |
-| ------------- | ------------- | ------------- | --------------- |
+| Itens do Orçamento  | Estimativa | Realidade | Dispesas Planejadas |
+| ------------------- | ---------- | --------  | ------------------  |
+| Pacotes de trabalho | R$18.558,00 | ------------- | --------------- |
+| Reserva de contigência | R$1855,80 | ------------- | --------------- |
+| Total do orçamento | R$20.413,80 | ------------- | --------------- |
 | ------------- | ------------- | ------------- | --------------- |
 
 ## Desempenho do Cronograma
-| Marcos  | Estimativa | Realidade  | 
-| ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
+
+| Marcos        | Estimativa                 |              Realidade           |
+| ------------  | ------------------------   | -------------------------------- |
+| Entrega da P1 | Front-end do projeto feito | Front-end entregue com sucesso | 
+| Entrega da P2 | Back-end do projeto feito  | Back-end entregue com bugs e sem a entidade "ingredientes"| 
 
 
 ## Desempenho de Qualidade
@@ -48,8 +49,14 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 | ------------- | ------------- | ------------- | 
 | ------------- | ------------- | ------------- | 
 | ------------- | ------------- | ------------- | 
-## Satisfação do cliente
 
+## Satisfação do cliente
+| Áreas | Situação |
+| ------ | ------- |
+| Orçamento | No orçamento |
+| Cronograma | Atraso no cronograma |
+| Qualidade | Esperado |
+| Comunicação | Boa frequência | 
 ***
 
 # Encerramento do projeto
