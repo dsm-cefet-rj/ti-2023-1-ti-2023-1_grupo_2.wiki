@@ -78,7 +78,8 @@ DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 
 Numero do risco | Descrição do risco identificado | Plano de Ação | Situação Atual 
 -- | -- | -- | -- |
-1 | Desencontro de informações, quando houver erro no entendimento entre as partes | Revalidar as informações validadas, confirmando com a equipe de PSW | Todas as informações estão sendo esclarecidas com as reuniões semanais
+1 | Desencontro de informações, quando houver erro no entendimento entre as partes | Revalidar as informações validadas, confirmando com a equipe de PSW | Todas as informações estão sendo esclarecidas com as reuniões semanais.
+2 | Falta de mão de obra, caso um membro da equipe saia do projeto | Retirar ou redistribuir a entidade faltante | A entidade ingredientes está atrasada e aguardando a conclusão pela equipe de psw. A eventual retirada dessa entidade poderá ocorrer caso não seja entregue.
 
 
 ***
