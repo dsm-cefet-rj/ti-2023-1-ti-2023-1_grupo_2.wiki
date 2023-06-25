@@ -20,6 +20,12 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 
 # Métricas do Projeto
 ## Métricas de sucesso
+| Métrica  | O que Medir | Encerramento da Métrica
+| ------------- | ------------- | ------------- | 
+| Implementação do sistema dentro do prazo estipulado  | Prazo  | Houveram atrasos no cronograma ao longo do projeto, terminando o projeto sem alguns requisitos de alto nível
+| Implementação do sistema rodando bem em todos os dias e horários de funcionamento da pizzaria.  | Disponibilidade do software | O software funciona com poucos bugs e disponível para uso da pizzaria |
+| Acessibilidade: a plataforma é acessível através de navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente | Multiplataforma | O software está acessível para multiplas plataformas |
+| Todos os requisitos de alto nível devem estar presentes e implementados no sistema | Métricas de Qualidade | O projeto não foi finalizado com os seguintes requisitos de alto nível: que os clientes paguem pelos seus pedidos, que o sistema armazene os dados dos clientes, como endereço, informações de pagamento e histórico de pedido |
 
 ## Desempenho orçamentário
 ## Desempenho do cronograma
