@@ -76,6 +76,11 @@ DIOGO SILVEIRA MENDONÇA|    |    |  C D|
 ### Report de Risco 12/06/23
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/a13e54ab-eec8-42e0-969b-c4ed18e6693a)
 
+Numero do risco | Descrição do risco identificado | Plano de Ação | Situação Atual 
+-- | -- | -- | -- |
+1 | Desencontro de informações, quando houver erro no entendimento entre as partes | Revalidar as informações validadas, confirmando com a equipe de PSW | Todas as informações estão sendo esclarecidas com as reuniões semanais
+
+
 ***
 # **Status Report 19/06/23** 
 
