@@ -66,10 +66,6 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 
 Descrever a gestão da comunicação. O que funcionou e o que não funcionou.
 
-##  Gestão de contratos
-
-Descrever experiência. O que funcionou e o que não funcionou.
-
 ## Gerenciamento de riscos
 
 Descreva o processo de gerenciamento de risco usado e, em seguida, liste as métricas de risco.
