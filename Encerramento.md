@@ -44,9 +44,9 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 ## Desempenho de Qualidade
 | Plano de Qualidade  | Modificações | Defeitos   | 
 | ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
-| ------------- | ------------- | ------------- | 
+| Controle de acesso	 | Ainda não foi implementado o controle de acesso para impedir o acesso às páginas do carrinho sem login.| Defeito identificado: É possível acessar as páginas de carrinho mesmo sem estar logado. | 
+| Acesso de administrador | Não foi implementado o acesso de administrador para adicionar pizzas ao cardápio. | Defeito identificado: Falta de acesso de administrador para adicionar pizzas ao cardápio. | 
+| Informação de login claro | Não foi fornecida uma informação clara no frontend para indicar quando o usuário está logado e permanece logado. | Defeito identificado: Falta de informação clara no frontend sobre o status de login do usuário. | 
 
 ## Satisfação do cliente
 | Áreas | Situação |
@@ -62,16 +62,21 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 
 ## Gestão de Comunicação
 
-Descrever a gestão da comunicação. O que funcionou e o que não funcionou.
+A gestão da comunicação no projeto foi bem-sucedida devido à realização de reuniões que ajudaram na comunicação da equipe e na organização do projeto. Para reaproveitar essa lição, é necessário manter reuniões regulares, estabelecer um calendário consistente, definir uma pauta clara e incentivar a comunicação aberta e transparente entre os membros da equipe. Uma lição malsucedida foi a falta de um calendário consistente de reuniões, o que pode ser corrigido ao estabelecer datas, horários e duração definidos para as sessões, além de designar um facilitador para conduzir as discussões de forma produtiva.
 
 ## Gerenciamento de riscos
 
-Descreva o processo de gerenciamento de risco usado e, em seguida, liste as métricas de risco.
-| --- | Risco Identificado | Risco Mitigado |
-| --- | --- | --- |
-| Orçamento | --- | --- |
-| Cronograma| --- | --- |
-| Qualidade | --- | --- |
+
+| Número do risco | Descrição do risco identificado                             | Plano de Ação                                                | Situação Atual                                             | Situação do Plano |
+|-----------------|---------------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------|-------------------|
+| 1               | Desencontro de informações, quando houver erro no entendimento | Revalidar as informações com a equipe de PSW                  | Todas as informações estão sendo esclarecidas nas reuniões | Efetivo           |
+| 2               | Falta de mão de obra caso um membro saia do projeto           | Retirar ou redistribuir a entidade faltante                  | A entidade "Ingredientes" está atrasada                     | Efetivo           |
+| 3               | Software introduzido com erros na entrega                     | Verificar a qualidade do software em cada fase do projeto    | O projeto está incompleto, aguardando solução da equipe     | Pouco efetivo     |
+| 4               | Descumprir o cronograma por atraso na entrega                 | Promover reuniões para alinhar horas extras com a equipe     | A equipe está fazendo horas extras para finalizar o projeto | Pouco efetivo     |
+| 5               | Orçamento insuficiente                                        | Revisão do plano de orçamento e diminuição dos custos        | Não houve problemas com o orçamento                        | Efetivo           |
+| 6               | Problemas com computadores e equipamentos                      | Utilização dos laboratórios do CEFET para realização das atividades | Não houveram problemas com equipamentos                | Efetivo           |
+
+
 
 
 ***
