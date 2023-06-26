@@ -105,4 +105,12 @@ Data | Meio de comunicação | Motivo | Integrantes
  Cadastro de usuário, Pedidos, Modelagem do Banco de Dados. Serviço de clientes, serviço de pedidos foram entregues.
 
 ***
+# **Status Report 23/06/23** 
+### Status Report (*Com changing request)
+
+
+
+
+
+***
 [Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
