@@ -73,3 +73,13 @@ Descreva o processo de gerenciamento de risco usado e, em seguida, liste as mét
 ***
 
 # Lições aprendidas
+| Assunto | Lições Bem-Sucedidas | Motivo para dar certo | Como Reaproveitar para outros Projetos | Lições Malsucedidas | O que poderia ser feito para dar certo |
+| --- | --- | --- | --- | --- | ---|
+| Comunicação | Reuniões são necessárias para o bom andamento do projeto | As reuniões ajudaram na comunicação da equipe e a organizar o projeto | Manter as reuniões para discussão do andamento e encaminhamento do projeto | Reuniões devem ser feitas o mais frequentemente possível | Não houve um calendário consistente de reuniões | Tornar as reuniões mais consistentes e produtivas além de tentar torná-las mais frequentes |
+| Custo | --- | --- | --- | --- | ---|
+| Desenvolvimento | --- | --- | O desenvolvimento do projeto encontrou certos empecilhos  | Devido aos atrasos no projeto o desenvolvimento se viu afetado, e acabou não sendo finalizado de forma satisfatória   | ---|
+| Gerenciamento de Problemas  | --- | --- | Lidar com os problemas do projeto para evitar atrasos  | Os problemas ocorridos não foram corrigidos a tempo, causando sequencias de atrasos no projeto  | Criar uma política de resolução de problemas o mais cedo possível para garantir que o projeto flua de acordo com o cronograma |
+| Planejamento do Projeto  | --- | --- | O projeto não conseguiu seguir o planejamento previsto  | Graças aos atrasos o projeto saiu do planejamento original  | ---|
+| Garantia da qualidade  | Testes de qualidade são importantes e necessários  | Testes de qualidade foram feitos  | --- | --- | ---|
+| Cronograma de entregáveis  | --- | --- | --- | Graças aos atrasos do projeto os entregáveis saíram por muitas vezes incompletos   | Lidar melhor com atrasos e resoluções de problema para que os entregáveis não sejam afetados |
+| Produtividade da Equipe  | --- | --- | --- | Produtividade não foi adequada a demanda do projeto, causando atrasos   | ---|
