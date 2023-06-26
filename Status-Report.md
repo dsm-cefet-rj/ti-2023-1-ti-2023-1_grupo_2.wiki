@@ -10,9 +10,9 @@
 
 ![22](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/8af3217e-41a4-428e-a72f-6329bd011d71)
 
+### Report de Custos
+[Report Custos](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/doc2.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true&cid=05820ae6-8f0f-4ff9-bdd2-ccd4cbb13aca)
 
- ### Report de Custos - 22/05/23
-<img width="1119" alt="Captura de Tela 2023-05-29 às 15 55 29" src="https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/50560204/2c4079a9-4f6c-43bd-b169-5d845d0285dd">
 
 ***
 
@@ -87,7 +87,6 @@ Numero do risco | Descrição do risco identificado | Plano de Ação | Situaç�
 
 ***
 # **Status Report 19/06/23** 
-
 
 
 
