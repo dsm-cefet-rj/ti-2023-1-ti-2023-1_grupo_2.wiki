@@ -106,7 +106,7 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 ***
 # **Status Report 23/06/23** 
-### Status Report (*Com changing request)
+### Status Report (*Com change request)
 
 
 
