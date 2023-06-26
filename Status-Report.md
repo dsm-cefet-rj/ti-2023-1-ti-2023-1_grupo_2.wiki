@@ -49,10 +49,7 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 ### Report de Qualidade 12/06/23
 
-A equipe de GPTI realiza testes semanais na aplicação para visualizar o andamento do projeto. Porém, como não houveram demais atualizações do projeto na parte de Back-end, a realização do teste continua no mesmo status da semana passada.
-       
-      - Telas do Front-end estão corretas e funcionando conforme o planejado.
-      - O projeto ainda continua sem integração com o servidor, gerando uma aplicação sem funcionalidades aparentes.
+Não houve necessidade de testes exploratórios por parte da equipe de Gerência, visto que nenhum outro componente do projeto foi desenvolvido desde o último Status Report.
 
 
 ### Matriz de Engajamento 12/06/23
