@@ -27,8 +27,8 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 | Acessibilidade: a plataforma é acessível através de navegadores web, permitindo que qualquer cliente da pizzaria possa fazer pedidos de forma conveniente | Multiplataforma | O software está acessível para multiplas plataformas |
 | Todos os requisitos de alto nível devem estar presentes e implementados no sistema | Métricas de Qualidade | O projeto não foi finalizado com os seguintes requisitos de alto nível: que os clientes paguem pelos seus pedidos, que o sistema armazene os dados dos clientes, como endereço, informações de pagamento e histórico de pedido |
 
-## Desempenho orçamentário
-| Itens do Orçamento  | Estimativa | Realidade | Dispesas Planejadas |
+## Gasto de Acordo com o Plano
+| Itens do Orçamento  | Estimativa | Custo Real| ONT |
 | ------------------- | ---------- | --------  | ------------------  |
 | Pacotes de trabalho | R$18.558,00 | ------------- | --------------- |
 | Reserva de contigência | R$1855,80 | ------------- | --------------- |
