@@ -30,10 +30,8 @@ Este Relatório de Encerramento do Projeto é criado para atingir os seguintes o
 ## Gasto de Acordo com o Plano
 | Itens do Orçamento  | Estimativa | Custo Real| ONT |
 | ------------------- | ---------- | --------  | ------------------  |
-| Pacotes de trabalho | R$18.558,00 | ------------- | --------------- |
-| Reserva de contigência | R$1855,80 | ------------- | --------------- |
-| Total do orçamento | R$20.413,80 | ------------- | --------------- |
-| ------------- | ------------- | ------------- | --------------- |
+| Total do orçamento | R$18.560,00 | 13.440,00 | 18560,00 |
+
 
 ## Desempenho do Cronograma
 
