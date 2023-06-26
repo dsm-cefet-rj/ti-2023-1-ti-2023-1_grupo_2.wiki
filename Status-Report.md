@@ -90,7 +90,19 @@ Numero do risco | Descrição do risco identificado | Plano de Ação | Situaç�
 
 ![Status Report - Grupo 2](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/e2a289cf-cb1f-4568-887f-46d333a7362b)
 
+### Report de Comunicação 12/06/23
+Data | Meio de comunicação | Motivo | Integrantes
+-- | -- | -- | --
+11/06/2023 | Teams |  Atualização sobre o andamento do back-end e finalização desse pacote de trabalho.| Guilherme Boiko (Gerência), Matheus Pereira (Gerência) e Eduardo Freitas (PSW)
 
+
+
+### Report de Qualidade 12/06/23
+
+A equipe de GPTI realiza testes semanais na aplicação para visualizar o andamento do projeto. Porém, como não houveram demais atualizações do projeto na parte de Back-end, a realização do teste continua no mesmo status da semana passada.
+       
+      - Telas do Front-end estão corretas e funcionando conforme o planejado.
+      - O projeto ainda continua sem integração com o servidor, gerando uma aplicação sem funcionalidades aparentes.
 
 ***
 [Planilha Status Report](https://cefetrjbr.sharepoint.com/:x:/r/sites/GestodeProjetos/_layouts/15/Doc.aspx?sourcedoc=%7B82D96CA2-F3BC-48A1-8EB9-B43B7FBD97EE%7D&file=onePageStatusReport.xlsx&action=default&mobileredirect=true)
