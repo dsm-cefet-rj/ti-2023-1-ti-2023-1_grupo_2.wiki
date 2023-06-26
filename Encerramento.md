@@ -2,8 +2,6 @@
 
 O projeto do software Pizza and Beer DuKahRioca foi bem-sucedido em proporcionar uma interface amigável no front-end, permitindo que os clientes fizessem pedidos de pizza de forma intuitiva. No entanto, foram identificados problemas e questões em aberto no back-end, como a falta de entrega da entidade "ingrediente" e a ausência de controle de acesso e acesso de administrador. É fundamental que essas questões sejam solucionadas para garantir a plena funcionalidade e segurança do sistema.
 
-**Para ser preenchido:**
-
 Este Relatório de Encerramento do Projeto é criado para atingir os seguintes objetivos:
 
 · Liberar qualquer orçamento restante para o projeto
