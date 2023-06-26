@@ -88,6 +88,8 @@ Numero do risco | Descrição do risco identificado | Plano de Ação | Situaç�
 ***
 # **Status Report 19/06/23** 
 
+![Status Report - Grupo 2](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_2/assets/61256001/e2a289cf-cb1f-4568-887f-46d333a7362b)
+
 
 
 ***
