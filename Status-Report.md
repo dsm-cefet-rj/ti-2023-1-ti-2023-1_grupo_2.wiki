@@ -30,7 +30,7 @@ Data | Meio de comunicação | Motivo | Integrantes
 
 ### Report de Qualidade - 29/05/23
 
-Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. E, tirando os atrasos significativos no back-end, todo o resto funcionou como o esperado. Não houveram bugs relacionados aos componentes dessa semana.
+Foram realizados os testes exploratórios semanais nos componentes já desenvolvidos. Não houveram bugs relacionados aos componentes dessa semana. O integrante de PSW Bernardo Macedo auxiliou a equipe de Gerência para a realização dos testes nos componentes do Back
 
 ***
 
